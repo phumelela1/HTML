@@ -1,0 +1,67 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 20px 800px 800px 20px;
+  grid-template-areas: 
+  "item1 item1"
+  "item2 item3"
+  "item4 item5"
+  "item6 item6"
+  ;
+  gap: 10px 0px;
+  background: navy;
+  justify-content: center;
+  align-content: center;
+}
+
+.item {
+  background: orangered;
+  border: 1px solid black;
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  color: aliceblue;
+  font-weight: bold;
+}
+
+
+.item1 {
+  grid-area: item1;
+  justify-self: start;
+}
+
+.item2{
+  grid-area: item2;
+}
+
+.item3{
+  grid-area: item3;
+}
+
+.item4{
+  grid-area: item4;
+}
+
+.item5{
+  grid-area: item5;
+}
+
+.item6{
+  grid-area: item6;
+  justify-self: end;
+}
+
+@media (max-width: 1024px) {
+
+  .container{
+
+    grid-template-columns: 1fr;
+    background: orange;
+  }
+
+  .item{
+    background: white;
+    color: black;
+  }
+  
+}
